@@ -1,0 +1,609 @@
+id,message,language,label,scam_type,risk_level,template_id,source
+1,"Congratulations! You have won a lottery of Rs. 5,00,000. Call now to claim your prize at 9800000001.",English,Scam,Lottery,High,real_1,real
+2,Your OTP for login is 482910. Do not share this with anyone.,English,Legit,,Low,real_2,real
+3,URGENT: Your bank account will be blocked. Verify your details immediately at http://fake-bank-nepal.com/verify,English,Scam,Banking,High,real_3,real
+4,"Dear customer, your monthly statement is ready. Login to your account to view.",English,Legit,,Low,real_4,real
+5,"You have been selected for a special loan offer of Rs. 2,00,000 at 0% interest. Apply now! Call 9811111111",English,Scam,Loan,High,real_5,real
+6,Your package has been dispatched. Expected delivery: 3-5 business days. Order #45231,English,Legit,,Low,real_6,real
+7,Win an iPhone 15! You are our lucky winner. Click here to claim: bit.ly/win123,English,Scam,Lottery,High,real_7,real
+8,Your appointment is confirmed for tomorrow at 2 PM. Please arrive on time.,English,Legit,,Low,real_8,real
+9,"ALERT: Unauthorized transaction of Rs. 9,999 detected on your account. Call 9800000000 immediately to block.",English,Scam,Banking,High,real_9,real
+10,"Thank you for your payment of Rs. 1,200. Transaction ID: TXN123456. Keep this for your records.",English,Legit,,Low,real_10,real
+11,Get a personal loan of Rs. 5 lakh instantly. No documents needed. Call now! Limited time offer.,English,Scam,Loan,High,real_11,real
+12,"Your electricity bill of Rs. 2,300 is due on 25th. Please pay to avoid disconnection.",English,Legit,,Low,real_12,real
+13,You have won a free trip to Dubai! Confirm your slot by sending your bank details and OTP to 9800000002.,English,Scam,Lottery,High,real_13,real
+14,"Your insurance premium of Rs. 4,500 has been deducted successfully. Policy remains active.",English,Legit,,Low,real_14,real
+15,LAST CHANCE: Claim your reward before midnight. Enter code WIN2024 now at tinyurl.com/claim999,English,Scam,Promotion,Medium,real_15,real
+16,"Hi, your order #45231 has been confirmed. You will receive it within 5 days.",English,Legit,,Low,real_16,real
+17,Your KYC is incomplete. Update now or your account will be suspended immediately. Click: bit.ly/kyc-nepal,English,Scam,Banking,High,real_17,real
+18,Welcome to our newsletter. You can unsubscribe at any time by replying STOP.,English,Legit,,Low,real_18,real
+19,"Earn Rs. 5,000 daily from home! No investment needed. WhatsApp 9800000003 now.",English,Scam,Promotion,High,real_19,real
+20,"Your salary has been credited. Available balance: Rs. 45,230. Thank you for banking with us.",English,Legit,,Low,real_20,real
+21,URGENT: Send your OTP to verify your identity or your account will be permanently closed. Call 9800000004,English,Scam,OTP,High,real_21,real
+22,We detected a login attempt from Chrome on Windows. If this was you no action needed.,English,Legit,,Low,real_22,real
+23,Share your OTP immediately to prevent account suspension. Call 9811111112 now.,English,Scam,OTP,High,real_23,real
+24,"Your fixed deposit of Rs. 1,00,000 has matured. Interest credited to your account.",English,Legit,,Low,real_24,real
+25,Verify your account to avoid suspension. Click here: http://scam-nepali-bank.xyz/verify,English,Scam,Banking,High,real_25,real
+26,"Your credit card bill of Rs. 8,500 is due on 15th. Pay to avoid late fee.",English,Legit,,Low,real_26,real
+27,IMPORTANT: Credit card suspended due to suspicious activity. Call 9800000005 to reactivate with OTP.,English,Scam,OTP,High,real_27,real
+28,Your flight PK202 is confirmed for 15th June. Check-in opens 24 hours before departure.,English,Legit,,Low,real_28,real
+29,"You qualify for a government subsidy of Rs. 25,000. Claim now before deadline! Limited slots available.",English,Scam,Promotion,High,real_29,real
+30,"Your tax refund of Rs. 12,500 has been processed. Check your account in 3-5 days.",English,Legit,,Low,real_30,real
+31,"FINAL WARNING: Pay Rs. 5,000 fine immediately or face legal action within 24 hours. Call 9800000006",English,Scam,Banking,High,real_31,real
+32,Your debit card ending 4521 was used at POS terminal for Rs. 450. Not you? Call 18001234.,English,Legit,,Low,real_32,real
+33,"Double your money in 30 days! Invest Rs. 10,000 get Rs. 20,000 back guaranteed. Call now!",English,Scam,Promotion,High,real_33,real
+34,Your subscription has been renewed successfully. Next renewal: June 2025.,English,Legit,,Low,real_34,real
+35,You are pre-approved for Rs. 10 lakh loan. No income proof required. Act now! Offer expires today.,English,Scam,Loan,High,real_35,real
+36,maile deko paisa firta deu,Roman Nepali,Legit,,Low,real_36,real
+37,timro paisa aaipugyo ki aayena,Roman Nepali,Legit,,Low,real_37,real
+38,transfer gareko paisa pathaideu bhai,Roman Nepali,Legit,,Low,real_38,real
+39,salary aayo hajur ko account ma,Roman Nepali,Legit,,Low,real_39,real
+40,bank bata paisa nikale receipt pathauchu,Roman Nepali,Legit,,Low,real_40,real
+41,mero paisa return gareos please transaction fail bhayo,Roman Nepali,Legit,,Low,real_41,real
+42,tapai le pathako paisa paiyena ek choti check garnus,Roman Nepali,Legit,,Low,real_42,real
+43,account ma paisa chha withdraw garnu paryo,Roman Nepali,Legit,,Low,real_43,real
+44,bhai paisa saro khanchha budget tight chha,Roman Nepali,Legit,,Low,real_44,real
+45,hamro paisa kati baki chha hisab garau,Roman Nepali,Legit,,Low,real_45,real
+46,tapai ko account block huncha abhi verify garnus natra account band hola call 9800000007,Roman Nepali,Scam,Banking,High,real_46,real
+47,tapai ko OTP ho 928374 kasailai nadiinuhos,Roman Nepali,Legit,,Low,real_47,real
+48,tapai le lottery jitnu bhayo Rs. 10 lakh aile call garnus 9800000001,Roman Nepali,Scam,Lottery,High,real_48,real
+49,tapai ko parcel dispatch bhayo 3-5 din ma pugcha order number 78421,Roman Nepali,Legit,,Low,real_49,real
+50,2 lakh loan chahiye kunai kagaz chainan aile apply garnus call 9800000008,Roman Nepali,Scam,Loan,High,real_50,real
+51,tapai ko appointment confirm bhayo bholi 3 baje aaunuhos,Roman Nepali,Legit,,Low,real_51,real
+52,urgent tapai ko bank account ma suspicious activity detected bhayo verify garnus bit.ly/verify-np,Roman Nepali,Scam,Banking,High,real_52,real
+53,tapai ko recharge safal bhayo Rs. 100 credit bhayo,Roman Nepali,Legit,,Low,real_53,real
+54,free iPhone jitnus lucky draw ma tapai ko naam chhan bhayo click garnus tinyurl.com/prize,Roman Nepali,Scam,Lottery,High,real_54,real
+55,tapai ko electricity bill Rs. 1800 chha 20 tarikh bhitra tirnus,Roman Nepali,Legit,,Low,real_55,real
+56,aile nai Rs. 5 lakh paisa paunu kunai guarantee chainan call garnus aile nai 9800000009,Roman Nepali,Scam,Loan,High,real_56,real
+57,tapai ko insurance premium katiyeko chha receipt hernus,Roman Nepali,Legit,,Low,real_57,real
+58,congratulations tapai Dubai trip jitnu bhayo bank details pathaunuhos 9800000010 ma,Roman Nepali,Scam,Lottery,High,real_58,real
+59,tapai ko order confirm bhayo order number 56231,Roman Nepali,Legit,,Low,real_59,real
+60,tapai ko KYC incomplete chha aile update nagare account suspend huncha link bit.ly/kyc-update,Roman Nepali,Scam,Banking,High,real_60,real
+61,tapai ko OTP share garnus natra account delete hola 9800123456 ma call garnus,Roman Nepali,Scam,OTP,High,real_61,real
+62,tapai ko OTP 483920 ho 5 minute samma valid chha kasailai nabataunuhos,Roman Nepali,Legit,,Low,real_62,real
+63,ghar bata Rs. 5000 roz kamaunu kunai lagani chainan WhatsApp garnus 9800000011,Roman Nepali,Scam,Promotion,High,real_63,real
+64,tapai ko work from home request approve bhayo Monday bata suru garnus,Roman Nepali,Legit,,Low,real_64,real
+65,tapai ko credit card suspend bhayo reactivate garnus OTP share gari 9800000012 ma,Roman Nepali,Scam,OTP,High,real_65,real
+66,tapai ko credit card bill Rs. 5200 chha 15 tarikh bhitra tirnus,Roman Nepali,Legit,,Low,real_66,real
+67,tapai monthly draw ma jitnu bhayo Rs. 50000 claim garnus expire huna aghi 9800000013,Roman Nepali,Scam,Lottery,High,real_67,real
+68,tapai ko tax refund Rs. 8000 process bhayo 3-5 din ma account ma aaucha,Roman Nepali,Legit,,Low,real_68,real
+69,tapai lai 24 ghanta bhitra Rs. 8000 fine tiraunu parcha natra legal case hola 9800000014,Roman Nepali,Scam,Banking,High,real_69,real
+70,tapai ko FD mature bhayo interest account ma credit bhayo,Roman Nepali,Legit,,Low,real_70,real
+71,tapai ko account block huncha verify nagai nabhayena bit.ly/verify aile garnus,Nepali,Scam,Banking,High,real_71,real
+72,tapai ko OTP 738291 kasailai nadiinuhos,Nepali,Legit,,Low,real_72,real
+73,lottery jitnu bhayo Rs. 8 lakh aile nai call garnus 9800000015,Nepali,Scam,Lottery,High,real_73,real
+74,tapai ko parcel dispatch bhayo 3-5 dinma pugcha,Nepali,Legit,,Low,real_74,real
+75,2 lakh rin chahiyo kunai kagaz chainan aile apply garnus,Nepali,Scam,Loan,High,real_75,real
+76,tapai ko appointment confirm bhayo bholi 2 baje aaunuhos,Nepali,Legit,,Low,real_76,real
+77,alert tapai ko account ma suspicious activity cha verify garnus bit.ly/np-verify,Nepali,Scam,Banking,High,real_77,real
+78,tapai ko recharge safal bhayo Rs. 200 credit bhayo,Nepali,Legit,,Low,real_78,real
+79,free iPhone jitnus lucky draw ma tapai naam chhan bhayo tinyurl.com/free-iphone,Nepali,Scam,Lottery,High,real_79,real
+80,tapai ko bijuli bill Rs. 2100 cha 25 tarikh samma tirnus,Nepali,Legit,,Low,real_80,real
+81,aile nai Rs. 10 lakh paunu kunai jamana chainan call garnus 9800000016,Nepali,Scam,Loan,High,real_81,real
+82,tapai ko bima premium katiyeko cha receipt hernus,Nepali,Legit,,Low,real_82,real
+83,Dubai yatra jitnu bhayo bank details pathaunuhos 9800000017 ma,Nepali,Scam,Lottery,High,real_83,real
+84,tapai ko KYC apurna cha aile update nagare account suspend huncha bit.ly/kyc-np,Nepali,Scam,Banking,High,real_85,real
+85,tapai ko email verify garnus link registered email ma pathaieko cha,Nepali,Legit,,Low,real_86,real
+86,tapai ko OTP arulai dinuhos natra khata band huncha 9800098765 ma call garnus,Nepali,Scam,OTP,High,real_87,real
+87,ghar bata Rs. 5000 dainik kamaunu kunai lagani chainan WhatsApp garnus 9800000018,Nepali,Scam,Promotion,High,real_88,real
+88,tapai ko credit card bill Rs. 7300 cha 20 tarikh samma tirnus,Nepali,Legit,,Low,real_90,real
+89,tapai ko credit card suspend bhayo OTP share gari reactivate garnus 9800000019 ma,Nepali,Scam,OTP,High,real_91,real
+90,tapai ko khata vivaran upalabdha cha official app bata download garnus,Nepali,Legit,,Low,real_92,real
+91,tapai ko paisa 30 dinma dobbar garnus Rs. 10000 lagaunu Rs. 20000 paunu,Nepali,Scam,Promotion,High,real_93,real
+92,tapai ko salary credit bhayo balance Rs. 52000 dhanyabad,Nepali,Legit,,Low,real_94,real
+93,tapai lai 24 ghantabhitra Rs. 8000 jarimana tirnuparcha natra kanuni karabahi huncha,Nepali,Scam,Banking,High,real_95,real
+94,tapai ko kar firta Rs. 9500 process bhayo 3-5 dinma khata ma aucha,Nepali,Legit,,Low,real_96,real
+95,tapai ko paisa hamro account ma aaipugyo dhanyabad,Roman Nepali,Legit,,Low,real_97,real
+96,mero account ma paisa halide timi sanga borrow garchu,Roman Nepali,Legit,,Low,real_98,real
+97,paisa transfer failure bhayo bank ma call garchu,Roman Nepali,Legit,,Low,real_99,real
+98,loan tirna baki chha bank janu paryo,Roman Nepali,Legit,,Low,real_100,real
+99,account ma paisa chhaina ATM gako thiye nikaldina,Roman Nepali,Legit,,Low,real_101,real
+100,bhai le paisa pathako raicha dhanyabad bhai,Roman Nepali,Legit,,Low,real_102,real
+101,hospital ko bill tirna paisa chaiyeko thiyo,Roman Nepali,Legit,,Low,real_103,real
+102,school fee ko paisa bank ma haleko chhu,Roman Nepali,Legit,,Low,real_104,real
+103,rent ko paisa yahi mahina dherai bhayo,Roman Nepali,Legit,,Low,real_105,real
+104,Please return my money the transaction failed last night,English,Legit,,Low,real_106,real
+105,My salary was not credited this month checking with HR,English,Legit,,Low,real_107,real
+106,Can you refund the payment I cancelled the order yesterday,English,Legit,,Low,real_108,real
+107,Bank transaction failed getting it resolved with customer care,English,Legit,,Low,real_109,real
+108,I withdrew cash from ATM for groceries today,English,Legit,,Low,real_110,real
+109,Medical bill payment done at the hospital counter,English,Legit,,Low,real_111,real
+110,School fee paid online successfully today,English,Legit,,Low,real_112,real
+111,Rent payment due this week transferring to landlord,English,Legit,,Low,real_113,real
+112,My account balance is low need to deposit tomorrow,English,Legit,,Low,real_114,real
+113,mero paisa firta garidinuhos transaction fail bhayo,Nepali,Legit,,Low,real_115,real
+114,salary aayena yo mahina HR sanga kura garnuparcha,Nepali,Legit,,Low,real_116,real
+115,bank ma paisa jamma garna janu cha aaja,Nepali,Legit,,Low,real_117,real
+116,hospital ko bill bank transfer gari tirne,Nepali,Legit,,Low,real_118,real
+117,school fee ko lagi paisa nikalnu cha,Nepali,Legit,,Low,real_119,real
+118,WINNERS SELECTED! You won Rs 2 lakh cash prize. Send account details to collect. Call 9800000020,English,Scam,Lottery,High,real_120,real
+119,Your account will be deactivated in 2 hours. Confirm identity by sharing OTP with our agent 9800000021,English,Scam,OTP,High,real_121,real
+120,Exclusive offer: Zero EMI loan of Rs 5 lakh approved for you. Call now before offer expires 9800000022,English,Scam,Loan,High,real_122,real
+121,SECURITY ALERT: Suspicious login on your account. Verify immediately: http://nepal-bank-secure.tk/login,English,Scam,Banking,High,real_123,real
+122,Congratulations from Nepal Telecom! You have won special prize. Collect at bit.ly/nt-prize-2024,English,Scam,Lottery,High,real_124,real
+123,account bachaunus aile nai OTP share garnus 9800000023 ma khata band huncha,Nepali,Scam,OTP,High,real_125,real
+124,50% off on your next purchase! Use code SAVE50 today only before midnight.,English,Scam,Promotion,Medium,real_126,real
+125,tapai le buy gareko product 20% discount paunu bhayo. limited time offer ho.,Roman Nepali,Scam,Promotion,Medium,real_127,real
+126,Special cashback offer: spend Rs. 500 get Rs. 100 back. Valid till Sunday.,English,Scam,Promotion,Medium,real_128,real
+127,timro paisa pathako raicha aayo ki aayena bhanera check gara na.,Roman Nepali,Legit,,Low,real_129,real
+128,bhai salary aako cha timilai paisa pathaideu aaja nai.,Roman Nepali,Legit,,Low,real_130,real
+129,hospital ko bill tirna paisa chaiyeko cha sathi sanga magne.,Roman Nepali,Legit,,Low,real_131,real
+130,account ma paisa chhaina aaja ATM gako thiye nikaldina.,Roman Nepali,Legit,,Low,real_132,real
+131,rent ko paisa yahi mahina dherai bhayo landlord le badha garyo.,Roman Nepali,Legit,,Low,real_133,real
+132,tapai ko paisa hamro account ma aaipugyo dhanyabad tapailai.,Roman Nepali,Legit,,Low,real_134,real
+133,school fee ko lagi paisa nikalnu cha bank garna parchha.,Roman Nepali,Legit,,Low,real_135,real
+134,bhai le paisa pathako raicha dhanyabad bhai timro sahayogko lagi.,Roman Nepali,Legit,,Low,real_136,real
+135,paisa transfer bhayo ki bhayena ek choti check garnus please.,Roman Nepali,Legit,,Low,real_137,real
+136,mero account ma paisa halide timi sanga borrow garchu yaar.,Roman Nepali,Legit,,Low,real_138,real
+137,Thank you Suresh for your purchase. Your invoice has been emailed to you.,English,Legit,None,Low,legit_ecommerce_en,synthetic
+138,"badhai chha! tapai lucky winner हुनुभयो Rs. 2,50,000 ko, inaam pauna 9803344556 ma call garnus",Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+139,"tapai ko bijuli bill Rs. 25,000 tirna baki cha, 25 gate agadi tirnuhos",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+140,तपाईंको eSewa खाता पुष्टिको लागि प्राप्त भएको OTP हामीलाई 9851234567 मा पठाउनुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+141,"Thank you for banking with Himalayan Bank. Your account balance as of today is Rs. 25,000.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+142,"Pre-approved loan of Rs. 3,00,000 waiting for you. Apply at http://nabil-kyc-alert.tk/login with just your citizenship number.",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+143,"Congratulations Ram, you have been shortlisted for the second round of interviews.",English,Legit,None,Low,legit_result_en,synthetic
+144,"धन्यवाद, तपाईंको Rs. 6,750 रकम सफलतापूर्वक प्राप्त भयो।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+145,"Can you send me Rs. 2,150 for the electricity bill this week?",English,Legit,None,Low,legit_family_chat_en,synthetic
+146,"We could not process your payment of Rs. 25,000 due to a network error. Please try again.",English,Legit,None,Low,legit_refund_en,synthetic
+147,"Use OTP 220987 to complete your transaction. Never share this code with anyone, including bank staff.",English,Legit,None,Low,legit_otp_real_en,synthetic
+148,"Interested in a quick loan of Rs. 2,150? Reply YES and we will contact you at 9800000001.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+149,Special festival offer! Get 50% off your next recharge. Dial *123# or call 9840011223 to activate.,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+150,"badhai chha! tapai lucky winner हुनुभयो Rs. 2,50,000 ko, inaam pauna 9823456780 ma call garnus",Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+151,"dai, ghar ko kharcha ko lagi paisa tirna baki cha, bihar samma tirdinchu",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+152,"Hi Anita, your package has been dispatched and will arrive within 2-3 business days.",English,Legit,None,Low,legit_delivery_en,synthetic
+153,"Your Nabil Bank debit card transaction of Rs. 12,300 was successful at POS terminal.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+154,Ncell is offering a free 10GB bonus data package for loyal customers. Login with your account at http://nabil-kyc-alert.tk/login to claim.,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+155,"धन्यवाद, तपाईंको Rs. 8,900 रकम सफलतापूर्वक प्राप्त भयो।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+156,"NTC le tapai lai free data bonus dine offer chalaeko cha, 9808765432 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+157,"NTC le tapai lai free data bonus dine offer chalaeko cha, 9861234509 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+158,Ncell is offering a free 10GB bonus data package for loyal customers. Login with your account at http://khalti-reward.cf/win to claim.,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+159,"Your refund of Rs. 8,900 for the cancelled order has been processed and will reflect in 3-5 business days.",English,Legit,None,Low,legit_refund_en,synthetic
+160,"Your order #Rs. 25,000 has been confirmed and will be shipped within 24 hours.",English,Legit,None,Low,legit_ecommerce_en,synthetic
+161,Thank you Sunita for your purchase. Your invoice has been emailed to you.,English,Legit,None,Low,legit_ecommerce_en,synthetic
+162,"Your electricity bill of Rs. 12,300 is due on the 25th. Pay via mobile banking to avoid late fee.",English,Legit,None,Low,legit_utility_en,synthetic
+163,"badhai chha! tapai lucky winner हुनुभयो Rs. 3,00,000 ko, inaam pauna 9765432198 ma call garnus",Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+164,Thank you Ram for your purchase. Your invoice has been emailed to you.,English,Legit,None,Low,legit_ecommerce_en,synthetic
+165,Special festival offer! Get 50% off your next recharge. Dial *123# or call 9823456780 to activate.,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+166,"tapai lai Rs. 5,00,000 ko loan tyo pass bhayeko cha, document chaidaina, 9823456780 ma call garnus aile nai",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+167,"tapai lai Rs. 3,00,000 ko loan tyo pass bhayeko cha, document chaidaina, 9808765432 ma call garnus aile nai",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+168,"तपाईं आज को भाग्यशाली विजेता हुनुहुन्छ! Rs. 5,00,000 इनाम पाउनका लागि 9851234567 मा सम्पर्क गर्नुहोस्।",Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+169,"Good news! You are eligible for a Rs. 12,300 gift voucher. Contact 9812345678 to know more.",English,Scam,Lottery,Medium,scam_lottery_win_en_medium,synthetic
+170,Vaccination camp will be held at the local ward office this Sunday from 9am.,English,Legit,None,Low,legit_govt_service_en,synthetic
+171,Your Ncell SIM is eligible for a free recharge of Rs. 500. Verify your number and password at http://bank-refund-np.click/verify,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+172,"NTC le tapai lai free data bonus dine offer chalaeko cha, 9779988776 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+173,"Small personal loans available from Rs. 25,000, low interest. Call 9808765432 for a free quote.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+174,तपाईंको Khalti खाता पुष्टिको लागि प्राप्त भएको OTP हामीलाई 9812345678 मा पठाउनुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+175,Your Prabhu Pay KYC OTP has expired. Send the new OTP to 9765432198 to keep your account active.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+176,Your OTP for login is 358461. Do not share this with anyone.,English,Legit,None,Low,legit_otp_real_en,synthetic
+177,"Need cash urgently? Get Rs. 3,00,000 in 10 minutes, no collateral. Download our app from http://globalime-alert.xyz/secure",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+178,Congratulations! Your Khalti number has been selected for a cashback reward of Rs. 15 lakh. Click http://sim-lock-alert.link/fix to claim now.,English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+179,NTC is offering a free 10GB bonus data package for loyal customers. Login with your account at http://esewa-cashback.ml/claim to claim.,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+180,तपाईं आज को भाग्यशाली विजेता हुनुहुन्छ! Rs. 15 lakh इनाम पाउनका लागि 9800000001 मा सम्पर्क गर्नुहोस्।,Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+181,"tapai le lottery jitnu bhayo Rs. 2,50,000! aile nai call garnus 9803344556",Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+182,"Need cash urgently? Get Rs. 3,00,000 in 10 minutes, no collateral. Download our app from http://esewa-cashback.ml/claim",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+183,"Ncell le tapai lai free data bonus dine offer chalaeko cha, 9851234567 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+184,"tapai ko Khalti khata block bhayeko cha, aile nai http://khalti-reward.cf/win ma verify garnus natra khata band huncha",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+185,"You have been selected for a small reward of Rs. 8,900 from our loyalty program. Call 9851234567 for details.",English,Scam,Lottery,Medium,scam_lottery_win_en_medium,synthetic
+186,"internet bill Rs. 4,500 yo mahina automatic renew huncha",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+187,"Your Nabil Bank debit card transaction of Rs. 6,750 was successful at POS terminal.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+188,"Hi Ram, your vehicle service is booked for Friday morning. Please arrive 15 minutes early.",English,Legit,None,Low,legit_appointment_en,synthetic
+189,जरुरी: तपाईंको NIC Asia Bank खातामा शंकास्पद गतिविधि फेला परेको छ। http://nabil-kyc-alert.tk/login मा गएर KYC अपडेट गर्नुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+190,बधाई छ! तपाईंले Rs. 8 lakh को लटरी जित्नुभयो। आफ्नो पुरस्कार दाबी गर्न अहिले नै 9823456780 मा फोन गर्नुहोस्।,Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+191,"Ncell le tapai lai free data bonus dine offer chalaeko cha, 9800000001 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+192,"Interested in a quick loan of Rs. 12,300? Reply YES and we will contact you at 9841122334.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+193,sathi le paisa pathako raicha dhanyabad sathi,Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+194,"Ram tapai ko parcel aaipugyo, bihar 10 baje samma ghar ma hunuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+195,aama le paisa pathako raicha dhanyabad aama,Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+196,"We could not process your payment of Rs. 4,500 due to a network error. Please try again.",English,Legit,None,Low,legit_refund_en,synthetic
+197,Your OTP for login is 605328. Do not share this with anyone.,English,Legit,None,Low,legit_otp_real_en,synthetic
+198,"sasto interest ma Rs. 15 lakh loan paunuhos kunai kagaj nabhaye pani, 9808765432 lai sms garnus",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+199,Your eSewa KYC OTP has expired. Send the new OTP to 9823456780 to keep your account active.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+200,dai kasto cha ghar ma sabai thik cha?,Roman Nepali,Legit,None,Low,legit_greeting_rn,synthetic
+201,"aja bhetna aunuhos na, ghar ma sabai sodhí basyo",Roman Nepali,Legit,None,Low,legit_greeting_rn,synthetic
+202,"IME Pay bata call gardai chu, khata verify garna OTP pathaunuhos 9841122334 ma",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+203,Your leave request has been approved by your manager.,English,Legit,None,Low,legit_workplace_en,synthetic
+204,Thank you Priya for your purchase. Your invoice has been emailed to you.,English,Legit,None,Low,legit_ecommerce_en,synthetic
+205,जरुरी: तपाईंको Nabil Bank खातामा शंकास्पद गतिविधि फेला परेको छ। http://globalime-alert.xyz/secure मा गएर KYC अपडेट गर्नुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+206,"Hi Bikash, your vehicle service is booked for Friday morning. Please arrive 15 minutes early.",English,Legit,None,Low,legit_appointment_en,synthetic
+207,"Khalti bata call gardai chu, khata verify garna OTP pathaunuhos 9803344556 ma",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+208,"Ncell le tapai lai free data bonus dine offer chalaeko cha, 9765432198 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+209,"You have been selected for a small reward of Rs. 8,900 from our loyalty program. Call 9808765432 for details.",English,Scam,Lottery,Medium,scam_lottery_win_en_medium,synthetic
+210,"Your salary has been credited. Available balance: Rs. 12,300.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+211,"Everest Bank ma shankaspad activity dekhiyo, KYC update garnu parcha http://nicasia-verify.ga/account ma natra account suspend huncha",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+212,"yo hapta matra 50% off recharge offer cha, aile nai activate garnus natra offer sakinchha",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+213,mama kasto cha ghar ma sabai thik cha?,Roman Nepali,Legit,None,Low,legit_greeting_rn,synthetic
+214,"Ncell customers get a free bonus pack this week. Reply BONUS to activate, no charges applied.",English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+215,"Your internet subscription of Rs. 8,900 will renew automatically next week.",English,Legit,None,Low,legit_utility_en,synthetic
+216,NTC is offering a free 10GB bonus data package for loyal customers. Login with your account at http://khalti-reward.cf/win to claim.,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+217,"Your refund of Rs. 6,750 for the cancelled order has been processed and will reflect in 3-5 business days.",English,Legit,None,Low,legit_refund_en,synthetic
+218,"Dear customer, suspicious activity detected on your Nabil Bank account. Update KYC now at http://ntc-databonus.top/claim or account will be suspended.",English,Scam,Banking,High,scam_bank_lock_en,synthetic
+219,"Your salary has been credited. Available balance: Rs. 25,000.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+220,तपाईंको ConnectIPS खाता पुष्टिको लागि प्राप्त भएको OTP हामीलाई 9812345678 मा पठाउनुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+221,URGENT: Do not ignore. Your OTP 739215 is required by our verification team. Reply with the code or call 9823456780 immediately.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+222,"cash on delivery Rs. 12,300 tirna baki cha, parcel pauda tirnuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+223,aama kasto cha ghar ma sabai thik cha?,Roman Nepali,Legit,None,Low,legit_greeting_rn,synthetic
+224,Your IME Pay KYC OTP has expired. Send the new OTP to 9765432198 to keep your account active.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+225,Congratulations! Your ConnectIPS number has been selected for a cashback reward of Rs. 8 lakh. Click http://ntc-databonus.top/claim to claim now.,English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+226,"tapai lai Rs. 8 lakh ko loan tyo pass bhayeko cha, document chaidaina, 9823456780 ma call garnus aile nai",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+227,"tapai ko OTP arulai dinuhos natra khata band huncha, 9800000001 ma call garnus",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+228,739215 is your verification code for account access. Valid for 5 minutes. Do not share with anyone.,English,Legit,None,Low,legit_otp_real_en,synthetic
+229,"aja Rs. 2,150 jamma bhayo, dhanyabad hai",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+230,This is Nabil Bank support. Please provide the OTP you received to confirm your identity and prevent account closure. Call 9840011223,English,Scam,OTP,High,scam_otp_share_en,synthetic
+231,"tapai ko eSewa khata block bhayeko cha, aile nai http://ntc-databonus.top/claim ma verify garnus natra khata band huncha",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+232,"IME Pay bata call gardai chu, khata verify garna OTP pathaunuhos 9861234509 ma",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+233,"internet bill Rs. 8,900 yo mahina automatic renew huncha",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+234,"We could not process your payment of Rs. 12,300 due to a network error. Please try again.",English,Legit,None,Low,legit_refund_en,synthetic
+235,"internet bill Rs. 12,300 yo mahina automatic renew huncha",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+236,"tapai lai Rs. 5,00,000 ko loan tyo pass bhayeko cha, document chaidaina, 9840011223 ma call garnus aile nai",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+237,"Can you send me Rs. 4,500 for the electricity bill this week?",English,Legit,None,Low,legit_family_chat_en,synthetic
+238,This is Prabhu Bank support. Please provide the OTP you received to confirm your identity and prevent account closure. Call 9808765432,English,Scam,OTP,High,scam_otp_share_en,synthetic
+239,"Sita tapai ko parcel aaipugyo, bihar 10 baje samma ghar ma hunuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+240,"eSewa bata call gardai chu, khata verify garna OTP pathaunuhos 9700123456 ma",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+241,"Hi Priya, your package has been dispatched and will arrive within 2-3 business days.",English,Legit,None,Low,legit_delivery_en,synthetic
+242,"Your loan EMI of Rs. 12,300 has been deducted successfully. Thank you.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+243,"Pre-approved loan of Rs. 2,50,000 waiting for you. Apply at http://bank-refund-np.click/verify with just your citizenship number.",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+244,"Hi Anita, your vehicle service is booked for Friday morning. Please arrive 15 minutes early.",English,Legit,None,Low,legit_appointment_en,synthetic
+245,"Congratulations! You have won a lottery of Rs. 10,00,000. Call now to claim your prize at 9861234509.",English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+246,"Hi Sita, your vehicle service is booked for Friday morning. Please arrive 15 minutes early.",English,Legit,None,Low,legit_appointment_en,synthetic
+247,"Your refund of Rs. 12,300 for the cancelled order has been processed and will reflect in 3-5 business days.",English,Legit,None,Low,legit_refund_en,synthetic
+248,"We could not process your payment of Rs. 2,150 due to a network error. Please try again.",English,Legit,None,Low,legit_refund_en,synthetic
+249,"tapai le lottery jitnu bhayo Rs. 10,00,000! aile nai call garnus 9803344556",Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+250,bahini le paisa pathako raicha dhanyabad bahini,Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+251,dai le paisa pathako raicha dhanyabad dai,Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+252,"Your complaint regarding the failed transaction of Rs. 25,000 has been received and is under review.",English,Legit,None,Low,legit_refund_en,synthetic
+253,"तपाईंको बच्चाको विद्यालय शुल्क Rs. 8,900 तिर्न बाँकी छ। कृपया समयमा तिर्नुहोस्।",Nepali,Legit,None,Low,legit_school_fee_np,synthetic
+254,Your NTC data pack will expire in 2 days. Recharge from the official app to continue service.,English,Legit,None,Low,legit_telecom_real_en,synthetic
+255,"तपाईंको तलब जम्मा भएको छ। उपलब्ध रकम: Rs. 4,500।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+256,bahini kasto cha ghar ma sabai thik cha?,Roman Nepali,Legit,None,Low,legit_greeting_rn,synthetic
+257,"Your order #Rs. 6,750 has been confirmed and will be shipped within 24 hours.",English,Legit,None,Low,legit_ecommerce_en,synthetic
+258,जरुरी: तपाईंको Global IME Bank खातामा शंकास्पद गतिविधि फेला परेको छ। http://connectips-secure.xyz/verify मा गएर KYC अपडेट गर्नुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+259,"tapai ko Prabhu Pay ma login problem dekhiyo, pahichan confirm garnuhos http://nicasia-verify.ga/account ma 24 hour bhitra",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+260,Thank you Sita for your purchase. Your invoice has been emailed to you.,English,Legit,None,Low,legit_ecommerce_en,synthetic
+261,"eSewa bata call gardai chu, khata verify garna OTP pathaunuhos 9861234509 ma",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+262,Your order has been delivered. Thank you for shopping with us.,English,Legit,None,Low,legit_delivery_en,synthetic
+263,तपाईंको Khalti वालेट अनौठो लगइनका कारण अस्थायी रूपमा रोकिएको छ। http://khalti-reward.cf/win मा गएर पहिचान पुष्टि गर्नुहोस्।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+264,"Hi Priya, your vehicle service is booked for Friday morning. Please arrive 15 minutes early.",English,Legit,None,Low,legit_appointment_en,synthetic
+265,"tapai lai Rs. 10,00,000 ko loan tyo pass bhayeko cha, document chaidaina, 9861234509 ma call garnus aile nai",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+266,"Received the Rs. 25,000 you transferred, thanks a lot.",English,Legit,None,Low,legit_family_chat_en,synthetic
+267,"Ncell le tapai lai free data bonus dine offer chalaeko cha, 9803344556 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+268,Get a personal loan of Rs. 15 lakh instantly. No documents needed. Call now at 9808765432!,English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+269,"तपाईंको तलब जम्मा भएको छ। उपलब्ध रकम: Rs. 6,750।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+270,"tapai le lottery jitnu bhayo Rs. 3,00,000! aile nai call garnus 9779988776",Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+271,"Congratulations Priya, you have been shortlisted for the second round of interviews.",English,Legit,None,Low,legit_result_en,synthetic
+272,"Your Nepal Rastra Bank debit card transaction of Rs. 2,150 was successful at POS terminal.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+273,हामी Khalti सहायता टिम हौं। खाता सुरक्षाका लागि तपाईंलाई आएको OTP 9700123456 मा भन्नुहोस्।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+274,NTC is offering a free 10GB bonus data package for loyal customers. Login with your account at http://ntc-databonus.top/claim to claim.,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+275,"Can you send me Rs. 25,000 for the electricity bill this week?",English,Legit,None,Low,legit_family_chat_en,synthetic
+276,"Pre-approved loan of Rs. 10,00,000 waiting for you. Apply at http://khalti-reward.cf/win with just your citizenship number.",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+277,Flat 20% cashback on your next online purchase over Rs 1000. Use code FEST20 today only!,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+278,"Thank you for banking with NIC Asia Bank. Your account balance as of today is Rs. 6,750.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+279,"Hi Sita, please submit your timesheet by Friday end of day.",English,Legit,None,Low,legit_workplace_en,synthetic
+280,"Your internet subscription of Rs. 25,000 will renew automatically next week.",English,Legit,None,Low,legit_utility_en,synthetic
+281,"tapai ko Prabhu Pay khata block bhayeko cha, aile nai http://bank-refund-np.click/verify ma verify garnus natra khata band huncha",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+282,Your NTC SIM is eligible for a free recharge of Rs. 500. Verify your number and password at http://nicasia-verify.ga/account,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+283,"प्रिय ग्राहक, तपाईंको Khalti खाता ब्लक भएको छ। लगइन गर्न र सुरक्षित गर्न http://bank-refund-np.click/verify मा तुरुन्त प्रमाणित गर्नुहोस्।",Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+284,"Hi Kumar, your package has been dispatched and will arrive within 2-3 business days.",English,Legit,None,Low,legit_delivery_en,synthetic
+285,URGENT: Your NIC Asia Bank account will be blocked. Verify your details immediately at http://khalti-reward.cf/win,English,Scam,Banking,High,scam_bank_lock_en,synthetic
+286,"hamro team le tapai ko account check garda samasya dekhiyo, OTP confirm garnu parcha 9841122334 lai bataunuhos",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+287,"Interested in a quick loan of Rs. 8,900? Reply YES and we will contact you at 9765432198.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+288,"Interested in a quick loan of Rs. 6,750? Reply YES and we will contact you at 9800000001.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+289,"Your complaint regarding the failed transaction of Rs. 12,300 has been received and is under review.",English,Legit,None,Low,legit_refund_en,synthetic
+290,Your Ncell data pack will expire in 2 days. Recharge from the official app to continue service.,English,Legit,None,Low,legit_telecom_real_en,synthetic
+291,"cash on delivery Rs. 4,500 tirna baki cha, parcel pauda tirnuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+292,"Thank you for banking with Sanima Bank. Your account balance as of today is Rs. 4,500.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+293,"Your refund of Rs. 4,500 for the cancelled order has been processed and will reflect in 3-5 business days.",English,Legit,None,Low,legit_refund_en,synthetic
+294,"tapai ko bijuli bill Rs. 4,500 tirna baki cha, 25 gate agadi tirnuhos",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+295,Special festival offer! Get 50% off your next recharge. Dial *123# or call 9765432198 to activate.,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+296,"Your order #Rs. 12,300 has been confirmed and will be shipped within 24 hours.",English,Legit,None,Low,legit_ecommerce_en,synthetic
+297,"Your internet subscription of Rs. 12,300 will renew automatically next week.",English,Legit,None,Low,legit_utility_en,synthetic
+298,358461 is your verification code for account access. Valid for 5 minutes. Do not share with anyone.,English,Legit,None,Low,legit_otp_real_en,synthetic
+299,"Hi Anita, please submit your timesheet by Friday end of day.",English,Legit,None,Low,legit_workplace_en,synthetic
+300,"Use OTP 914072 to complete your transaction. Never share this code with anyone, including bank staff.",English,Legit,None,Low,legit_otp_real_en,synthetic
+301,Thank you Bikash for your purchase. Your invoice has been emailed to you.,English,Legit,None,Low,legit_ecommerce_en,synthetic
+302,"sasto interest ma Rs. 15 lakh loan paunuhos kunai kagaj nabhaye pani, 9765432198 lai sms garnus",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+303,"Interested in a quick loan of Rs. 8,900? Reply YES and we will contact you at 9851234567.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+304,"Ncell le tapai lai free data bonus dine offer chalaeko cha, 9700123456 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+305,तपाईंको Prabhu Pay खाता पुष्टिको लागि प्राप्त भएको OTP हामीलाई 9800000001 मा पठाउनुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+306,Your Ncell SIM is eligible for a free recharge of Rs. 500. Verify your number and password at http://loan-approve-np.info/apply,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+307,तपाईं आज को भाग्यशाली विजेता हुनुहुन्छ! Rs. 15 lakh इनाम पाउनका लागि 9823456780 मा सम्पर्क गर्नुहोस्।,Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+308,"Your complaint regarding the failed transaction of Rs. 2,150 has been received and is under review.",English,Legit,None,Low,legit_refund_en,synthetic
+309,"cash on delivery Rs. 8,900 tirna baki cha, parcel pauda tirnuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+310,"NTC le tapai lai free data bonus dine offer chalaeko cha, 9841122334 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+311,"Hi Ram, your package has been dispatched and will arrive within 2-3 business days.",English,Legit,None,Low,legit_delivery_en,synthetic
+312,"aja Rs. 25,000 jamma bhayo, dhanyabad hai",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+313,Your passport application has been processed. Please visit the department to collect it.,English,Legit,None,Low,legit_govt_service_en,synthetic
+314,Thank you for recharging with Ncell. Your balance has been updated.,English,Legit,None,Low,legit_telecom_real_en,synthetic
+315,"बधाई छ! तपाईंले Rs. 5,00,000 को लटरी जित्नुभयो। आफ्नो पुरस्कार दाबी गर्न अहिले नै 9823456780 मा फोन गर्नुहोस्।",Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+316,"Your electricity bill of Rs. 6,750 is due on the 25th. Pay via mobile banking to avoid late fee.",English,Legit,None,Low,legit_utility_en,synthetic
+317,"Your salary has been credited. Available balance: Rs. 4,500.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+318,NTC is offering a free 10GB bonus data package for loyal customers. Login with your account at http://bank-refund-np.click/verify to claim.,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+319,"NTC le tapai lai free data bonus dine offer chalaeko cha, 9700123456 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+320,Pre-approved loan of Rs. 8 lakh waiting for you. Apply at http://ntc-databonus.top/claim with just your citizenship number.,English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+321,Reminder: team meeting has been rescheduled to 3pm tomorrow.,English,Legit,None,Low,legit_workplace_en,synthetic
+322,"Pre-approved loan of Rs. 3,00,000 waiting for you. Apply at http://khalti-reward.cf/win with just your citizenship number.",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+323,"tapai ko IME Pay ma login problem dekhiyo, pahichan confirm garnuhos http://sim-lock-alert.link/fix ma 24 hour bhitra",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+324,"bhai, ghar ko kharcha ko lagi paisa tirna baki cha, bihar samma tirdinchu",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+325,तपाईंको IME Pay वालेट अनौठो लगइनका कारण अस्थायी रूपमा रोकिएको छ। http://sim-lock-alert.link/fix मा गएर पहिचान पुष्टि गर्नुहोस्।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+326,"तपाईंको तलब जम्मा भएको छ। उपलब्ध रकम: Rs. 8,900।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+327,"प्रिय ग्राहक, तपाईंको Prabhu Pay खाता ब्लक भएको छ। लगइन गर्न र सुरक्षित गर्न http://sim-lock-alert.link/fix मा तुरुन्त प्रमाणित गर्नुहोस्।",Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+328,"tapai ko Khalti ma login problem dekhiyo, pahichan confirm garnuhos http://sim-lock-alert.link/fix ma 24 hour bhitra",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+329,Please collect your salary slip from HR office this week.,English,Legit,None,Low,legit_workplace_en,synthetic
+330,"cash on delivery Rs. 2,150 tirna baki cha, parcel pauda tirnuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+331,"Reminder: your water bill payment of Rs. 2,150 is due this month.",English,Legit,None,Low,legit_utility_en,synthetic
+332,Your parcel is out for delivery today between 2pm-6pm. Please keep your phone reachable.,English,Legit,None,Low,legit_delivery_en,synthetic
+333,Your Khalti KYC OTP has expired. Send the new OTP to 9808765432 to keep your account active.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+334,"Ncell le tapai lai free data bonus dine offer chalaeko cha, 9840011223 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+335,Your OTP for login is 914072. Do not share this with anyone.,English,Legit,None,Low,legit_otp_real_en,synthetic
+336,"cash on delivery Rs. 25,000 tirna baki cha, parcel pauda tirnuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+337,Your Ncell SIM is eligible for a free recharge of Rs. 500. Verify your number and password at http://esewa-cashback.ml/claim,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+338,"धन्यवाद, तपाईंको Rs. 12,300 रकम सफलतापूर्वक प्राप्त भयो।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+339,605328 is your verification code for account access. Valid for 5 minutes. Do not share with anyone.,English,Legit,None,Low,legit_otp_real_en,synthetic
+340,बधाई छ! तपाईंले Rs. 15 lakh को लटरी जित्नुभयो। आफ्नो पुरस्कार दाबी गर्न अहिले नै 9851234567 मा फोन गर्नुहोस्।,Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+341,"Your electricity bill of Rs. 25,000 is due on the 25th. Pay via mobile banking to avoid late fee.",English,Legit,None,Low,legit_utility_en,synthetic
+342,"Small personal loans available from Rs. 8,900, low interest. Call 9841122334 for a free quote.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+343,बधाई छ! तपाईंले Rs. 15 lakh को लटरी जित्नुभयो। आफ्नो पुरस्कार दाबी गर्न अहिले नै 9823456780 मा फोन गर्नुहोस्।,Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+344,Your Ncell SIM is eligible for a free recharge of Rs. 500. Verify your number and password at http://ntc-databonus.top/claim,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+345,"तपाईं आज को भाग्यशाली विजेता हुनुहुन्छ! Rs. 3,00,000 इनाम पाउनका लागि 9812345678 मा सम्पर्क गर्नुहोस्।",Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+346,"Need cash urgently? Get Rs. 10,00,000 in 10 minutes, no collateral. Download our app from http://esewa-cashback.ml/claim",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+347,"Your electricity bill of Rs. 2,150 is due on the 25th. Pay via mobile banking to avoid late fee.",English,Legit,None,Low,legit_utility_en,synthetic
+348,"sasto interest ma Rs. 10,00,000 loan paunuhos kunai kagaj nabhaye pani, 9851234567 lai sms garnus",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+349,जरुरी: तपाईंको Sanima Bank खातामा शंकास्पद गतिविधि फेला परेको छ। http://connectips-secure.xyz/verify मा गएर KYC अपडेट गर्नुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+350,तपाईं आज को भाग्यशाली विजेता हुनुहुन्छ! Rs. 15 lakh इनाम पाउनका लागि 9808765432 मा सम्पर्क गर्नुहोस्।,Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+351,"Himalayan Bank ma shankaspad activity dekhiyo, KYC update garnu parcha http://ntc-databonus.top/claim ma natra account suspend huncha",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+352,"hamro team le tapai ko account check garda samasya dekhiyo, OTP confirm garnu parcha 9765432198 lai bataunuhos",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+353,बधाई छ! तपाईंले Rs. 15 lakh को लटरी जित्नुभयो। आफ्नो पुरस्कार दाबी गर्न अहिले नै 9803344556 मा फोन गर्नुहोस्।,Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+354,"Bikash tapai ko parcel aaipugyo, bihar 10 baje samma ghar ma hunuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+355,Reminder: your vehicle tax renewal is due this month at the transport office.,English,Legit,None,Low,legit_govt_service_en,synthetic
+356,"You have been selected for a small reward of Rs. 4,500 from our loyalty program. Call 9808765432 for details.",English,Scam,Lottery,Medium,scam_lottery_win_en_medium,synthetic
+357,"Your order #Rs. 4,500 has been confirmed and will be shipped within 24 hours.",English,Legit,None,Low,legit_ecommerce_en,synthetic
+358,"Your complaint regarding the failed transaction of Rs. 8,900 has been received and is under review.",English,Legit,None,Low,legit_refund_en,synthetic
+359,"Anita tapai ko parcel aaipugyo, bihar 10 baje samma ghar ma hunuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+360,तपाईंको IME Pay खाता पुष्टिको लागि प्राप्त भएको OTP हामीलाई 9812345678 मा पठाउनुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+361,bhai kasto cha ghar ma sabai thik cha?,Roman Nepali,Legit,None,Low,legit_greeting_rn,synthetic
+362,"प्रिय ग्राहक, तपाईंको ConnectIPS खाता ब्लक भएको छ। लगइन गर्न र सुरक्षित गर्न http://loan-approve-np.info/apply मा तुरुन्त प्रमाणित गर्नुहोस्।",Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+363,"Priya tapai ko parcel aaipugyo, bihar 10 baje samma ghar ma hunuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+364,914072 is your verification code for account access. Valid for 5 minutes. Do not share with anyone.,English,Legit,None,Low,legit_otp_real_en,synthetic
+365,तपाईंको मासिक स्टेटमेन्ट तयार छ। हेर्नको लागि लगइन गर्नुहोस्।,Nepali,Legit,None,Low,legit_chat_np,synthetic
+366,"Your refund of Rs. 25,000 for the cancelled order has been processed and will reflect in 3-5 business days.",English,Legit,None,Low,legit_refund_en,synthetic
+367,Your NTC SIM is eligible for a free recharge of Rs. 500. Verify your number and password at http://nabil-kyc-alert.tk/login,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+368,Your Prabhu Pay account needs verification. Share the OTP 605328 sent to you with our agent at 9700123456 to resolve the issue.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+369,"तपाईंको बच्चाको विद्यालय शुल्क Rs. 6,750 तिर्न बाँकी छ। कृपया समयमा तिर्नुहोस्।",Nepali,Legit,None,Low,legit_school_fee_np,synthetic
+370,"tapai ko ConnectIPS ma login problem dekhiyo, pahichan confirm garnuhos http://sim-lock-alert.link/fix ma 24 hour bhitra",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+371,"बधाई छ! तपाईंले Rs. 5,00,000 को लटरी जित्नुभयो। आफ्नो पुरस्कार दाबी गर्न अहिले नै 9861234509 मा फोन गर्नुहोस्।",Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+372,"प्रिय ग्राहक, तपाईंको Prabhu Pay खाता ब्लक भएको छ। लगइन गर्न र सुरक्षित गर्न http://globalime-alert.xyz/secure मा तुरुन्त प्रमाणित गर्नुहोस्।",Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+373,Your OTP for login is 739215. Do not share this with anyone.,English,Legit,None,Low,legit_otp_real_en,synthetic
+374,"Congratulations Sunita, you have been shortlisted for the second round of interviews.",English,Legit,None,Low,legit_result_en,synthetic
+375,"tapai lai Rs. 2,50,000 ko loan tyo pass bhayeko cha, document chaidaina, 9808765432 ma call garnus aile nai",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+376,"hamro team le tapai ko account check garda samasya dekhiyo, OTP confirm garnu parcha 9861234509 lai bataunuhos",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+377,"Use OTP 605328 to complete your transaction. Never share this code with anyone, including bank staff.",English,Legit,None,Low,legit_otp_real_en,synthetic
+378,जरुरी: तपाईंको Himalayan Bank खातामा शंकास्पद गतिविधि फेला परेको छ। http://sim-lock-alert.link/fix मा गएर KYC अपडेट गर्नुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+379,तपाईंको Prabhu Pay वालेट अनौठो लगइनका कारण अस्थायी रूपमा रोकिएको छ। http://esewa-cashback.ml/claim मा गएर पहिचान पुष्टि गर्नुहोस्।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+380,"Use OTP 739215 to complete your transaction. Never share this code with anyone, including bank staff.",English,Legit,None,Low,legit_otp_real_en,synthetic
+381,"paisa aaipugyo, samasya bhayena, dhanyabad",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+382,"Good news! You are eligible for a Rs. 2,150 gift voucher. Contact 9840011223 to know more.",English,Scam,Lottery,Medium,scam_lottery_win_en_medium,synthetic
+383,"internet bill Rs. 25,000 yo mahina automatic renew huncha",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+384,"sasto interest ma Rs. 2,50,000 loan paunuhos kunai kagaj nabhaye pani, 9840011223 lai sms garnus",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+385,"NTC le tapai lai free data bonus dine offer chalaeko cha, 9823456780 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+386,"Your complaint regarding the failed transaction of Rs. 6,750 has been received and is under review.",English,Legit,None,Low,legit_refund_en,synthetic
+387,"Hi Suresh, your vehicle service is booked for Friday morning. Please arrive 15 minutes early.",English,Legit,None,Low,legit_appointment_en,synthetic
+388,Special festival offer! Get 50% off your next recharge. Dial *123# or call 9803344556 to activate.,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+389,"Congratulations Sita, you have been shortlisted for the second round of interviews.",English,Legit,None,Low,legit_result_en,synthetic
+390,"Hi Sunita, your package has been dispatched and will arrive within 2-3 business days.",English,Legit,None,Low,legit_delivery_en,synthetic
+391,NTC is offering a free 10GB bonus data package for loyal customers. Login with your account at http://connectips-secure.xyz/verify to claim.,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+392,"Your Everest Bank debit card transaction of Rs. 12,300 was successful at POS terminal.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+393,"Thank you for banking with Global IME Bank. Your account balance as of today is Rs. 25,000.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+394,जरुरी: तपाईंको Himalayan Bank खातामा शंकास्पद गतिविधि फेला परेको छ। http://nicasia-verify.ga/account मा गएर KYC अपडेट गर्नुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+395,Your Khalti account needs verification. Share the OTP 358461 sent to you with our agent at 9841122334 to resolve the issue.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+396,Get a personal loan of Rs. 8 lakh instantly. No documents needed. Call now at 9800000001!,English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+397,"Your loan EMI of Rs. 6,750 has been deducted successfully. Thank you.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+398,"Received the Rs. 12,300 you transferred, thanks a lot.",English,Legit,None,Low,legit_family_chat_en,synthetic
+399,"Congratulations Bikash, you have been shortlisted for the second round of interviews.",English,Legit,None,Low,legit_result_en,synthetic
+400,"Hi Kumar, please submit your timesheet by Friday end of day.",English,Legit,None,Low,legit_workplace_en,synthetic
+401,"Congratulations! You have won a lottery of Rs. 10,00,000. Call now to claim your prize at 9800000001.",English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+402,"Your internet subscription of Rs. 4,500 will renew automatically next week.",English,Legit,None,Low,legit_utility_en,synthetic
+403,अभिभावक बैठक यस शुक्रबार बिहान १० बजे हुनेछ। उपस्थित हुनुहोला।,Nepali,Legit,None,Low,legit_school_fee_np,synthetic
+404,"Need cash urgently? Get Rs. 8 lakh in 10 minutes, no collateral. Download our app from http://khalti-reward.cf/win",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+405,Your order has been packed and is ready for pickup at the nearest branch.,English,Legit,None,Low,legit_ecommerce_en,synthetic
+406,"NTC le tapai lai free data bonus dine offer chalaeko cha, 9840011223 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+407,"Small personal loans available from Rs. 2,150, low interest. Call 9851234567 for a free quote.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+408,"sasto interest ma Rs. 2,50,000 loan paunuhos kunai kagaj nabhaye pani, 9700123456 lai sms garnus",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+409,"Your loan EMI of Rs. 2,150 has been deducted successfully. Thank you.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+410,Special festival offer! Get 50% off your next recharge. Dial *123# or call 9861234509 to activate.,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+411,"NIC Asia Bank ma shankaspad activity dekhiyo, KYC update garnu parcha http://nicasia-verify.ga/account ma natra account suspend huncha",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+412,Thank you Anita for your purchase. Your invoice has been emailed to you.,English,Legit,None,Low,legit_ecommerce_en,synthetic
+413,"Thank you for banking with NIC Asia Bank. Your account balance as of today is Rs. 12,300.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+414,Congratulations! Your scholarship application has been approved. Visit the office for documentation.,English,Legit,None,Low,legit_result_en,synthetic
+415,"Need cash urgently? Get Rs. 15 lakh in 10 minutes, no collateral. Download our app from http://globalime-alert.xyz/secure",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+416,"tapai ko order dispatch bhaisakyo, 2-3 din bhitra aaipugne cha",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+417,Don't forget to pay the house rent before the 5th this month.,English,Legit,None,Low,legit_family_chat_en,synthetic
+418,"internet bill Rs. 6,750 yo mahina automatic renew huncha",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+419,"Dear valued customer, your IME Pay account has been locked. Please verify to login and secure it at http://nicasia-verify.ga/account",English,Scam,Banking,High,scam_bank_lock_en,synthetic
+420,Your Prabhu Pay KYC OTP has expired. Send the new OTP to 9840011223 to keep your account active.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+421,Special festival offer! Get 50% off your next recharge. Dial *123# or call 9851234567 to activate.,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+422,"तपाईंको बच्चाको विद्यालय शुल्क Rs. 25,000 तिर्न बाँकी छ। कृपया समयमा तिर्नुहोस्।",Nepali,Legit,None,Low,legit_school_fee_np,synthetic
+423,Reminder: your appointment with Dr. Sharma is scheduled for tomorrow at 11am.,English,Legit,None,Low,legit_appointment_en,synthetic
+424,बधाई छ! तपाईंले Rs. 15 lakh को लटरी जित्नुभयो। आफ्नो पुरस्कार दाबी गर्न अहिले नै 9840011223 मा फोन गर्नुहोस्।,Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+425,"You have been selected for a small reward of Rs. 25,000 from our loyalty program. Call 9808765432 for details.",English,Scam,Lottery,Medium,scam_lottery_win_en_medium,synthetic
+426,"धन्यवाद, तपाईंको Rs. 2,150 रकम सफलतापूर्वक प्राप्त भयो।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+427,"Congratulations! Your eSewa number has been selected for a cashback reward of Rs. 10,00,000. Click http://nabil-kyc-alert.tk/login to claim now.",English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+428,"yesto mahina budget tight cha, salary aaye pachi tirna paunchu hai",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+429,"hamro team le tapai ko account check garda samasya dekhiyo, OTP confirm garnu parcha 9800000001 lai bataunuhos",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+430,sathi kasto cha ghar ma sabai thik cha?,Roman Nepali,Legit,None,Low,legit_greeting_rn,synthetic
+431,"Received the Rs. 6,750 you transferred, thanks a lot.",English,Legit,None,Low,legit_family_chat_en,synthetic
+432,"tapai ko OTP arulai dinuhos natra khata band huncha, 9823456780 ma call garnus",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+433,"Reminder: your water bill payment of Rs. 4,500 is due this month.",English,Legit,None,Low,legit_utility_en,synthetic
+434,"Hi Bikash, your package has been dispatched and will arrive within 2-3 business days.",English,Legit,None,Low,legit_delivery_en,synthetic
+435,"तपाईंको बच्चाको विद्यालय शुल्क Rs. 12,300 तिर्न बाँकी छ। कृपया समयमा तिर्नुहोस्।",Nepali,Legit,None,Low,legit_school_fee_np,synthetic
+436,"NTC le tapai lai free data bonus dine offer chalaeko cha, 9812345678 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+437,Your OTP for login is 220987. Do not share this with anyone.,English,Legit,None,Low,legit_otp_real_en,synthetic
+438,"Use OTP 482910 to complete your transaction. Never share this code with anyone, including bank staff.",English,Legit,None,Low,legit_otp_real_en,synthetic
+439,"Sunita tapai ko parcel aaipugyo, bihar 10 baje samma ghar ma hunuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+440,"Prabhu Pay bata call gardai chu, khata verify garna OTP pathaunuhos 9803344556 ma",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+441,"aja Rs. 6,750 jamma bhayo, dhanyabad hai",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+442,Thank you Kumar for your purchase. Your invoice has been emailed to you.,English,Legit,None,Low,legit_ecommerce_en,synthetic
+443,"Your loan EMI of Rs. 25,000 has been deducted successfully. Thank you.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+444,तपाईंको Khalti खाता पुष्टिको लागि प्राप्त भएको OTP हामीलाई 9765432198 मा पठाउनुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+445,"Need cash urgently? Get Rs. 8 lakh in 10 minutes, no collateral. Download our app from http://bank-refund-np.click/verify",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+446,Your eSewa account needs verification. Share the OTP 739215 sent to you with our agent at 9841122334 to resolve the issue.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+447,Your Ncell SIM is eligible for a free recharge of Rs. 500. Verify your number and password at http://nabil-kyc-alert.tk/login,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+448,bihar office aauna aghi call garnu hola,Roman Nepali,Legit,None,Low,legit_greeting_rn,synthetic
+449,Your Khalti KYC OTP has expired. Send the new OTP to 9765432198 to keep your account active.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+450,हामी IME Pay सहायता टिम हौं। खाता सुरक्षाका लागि तपाईंलाई आएको OTP 9800000001 मा भन्नुहोस्।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+451,"tapai ko OTP arulai dinuhos natra khata band huncha, 9803344556 ma call garnus",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+452,"Received the Rs. 2,150 you transferred, thanks a lot.",English,Legit,None,Low,legit_family_chat_en,synthetic
+453,"tapai ko eSewa khata block bhayeko cha, aile nai http://nicasia-verify.ga/account ma verify garnus natra khata band huncha",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+454,"You are today's LUCKY WINNER of Rs. 3,00,000 in the national SMS lottery. Claim before midnight at http://globalime-alert.xyz/secure",English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+455,"tapai le lottery jitnu bhayo Rs. 3,00,000! aile nai call garnus 9800000001",Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+456,Special festival offer! Get 50% off your next recharge. Dial *123# or call 9779988776 to activate.,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+457,"तपाईंको बच्चाको विद्यालय शुल्क Rs. 4,500 तिर्न बाँकी छ। कृपया समयमा तिर्नुहोस्।",Nepali,Legit,None,Low,legit_school_fee_np,synthetic
+458,"Reminder: your water bill payment of Rs. 25,000 is due this month.",English,Legit,None,Low,legit_utility_en,synthetic
+459,"tapai ko bijuli bill Rs. 2,150 tirna baki cha, 25 gate agadi tirnuhos",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+460,"Your Everest Bank debit card transaction of Rs. 2,150 was successful at POS terminal.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+461,Congratulations! You have won a lottery of Rs. 15 lakh. Call now to claim your prize at 9861234509.,English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+462,ALERT: Unauthorized login detected on your Himalayan Bank internet banking. Secure your account now at http://connectips-secure.xyz/verify,English,Scam,Banking,High,scam_bank_lock_en,synthetic
+463,"Small personal loans available from Rs. 8,900, low interest. Call 9803344556 for a free quote.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+464,"Hi Suresh, your package has been dispatched and will arrive within 2-3 business days.",English,Legit,None,Low,legit_delivery_en,synthetic
+465,"tapai ko IME Pay ma login problem dekhiyo, pahichan confirm garnuhos http://ntc-databonus.top/claim ma 24 hour bhitra",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+466,Your Khalti account needs verification. Share the OTP 739215 sent to you with our agent at 9765432198 to resolve the issue.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+467,Your eSewa wallet is temporarily suspended due to unusual login. Confirm your identity at http://nabil-kyc-alert.tk/login within 24 hours.,English,Scam,Banking,High,scam_bank_lock_en,synthetic
+468,"तपाईंको तलब जम्मा भएको छ। उपलब्ध रकम: Rs. 25,000।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+469,"Ncell le tapai lai free data bonus dine offer chalaeko cha, 9812345678 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+470,Special festival offer! Get 50% off your next recharge. Dial *123# or call 9812345678 to activate.,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+471,"Can you send me Rs. 6,750 for the electricity bill this week?",English,Legit,None,Low,legit_family_chat_en,synthetic
+472,"sasto interest ma Rs. 5,00,000 loan paunuhos kunai kagaj nabhaye pani, 9840011223 lai sms garnus",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+473,"We could not process your payment of Rs. 8,900 due to a network error. Please try again.",English,Legit,None,Low,legit_refund_en,synthetic
+474,This is NIC Asia Bank support. Please provide the OTP you received to confirm your identity and prevent account closure. Call 9812345678,English,Scam,OTP,High,scam_otp_share_en,synthetic
+475,"Hi Kumar, your vehicle service is booked for Friday morning. Please arrive 15 minutes early.",English,Legit,None,Low,legit_appointment_en,synthetic
+476,"hamro team le tapai ko account check garda samasya dekhiyo, OTP confirm garnu parcha 9851234567 lai bataunuhos",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+477,"tapai ko eSewa ma login problem dekhiyo, pahichan confirm garnuhos http://connectips-secure.xyz/verify ma 24 hour bhitra",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+478,This is Sanima Bank support. Please provide the OTP you received to confirm your identity and prevent account closure. Call 9812345678,English,Scam,OTP,High,scam_otp_share_en,synthetic
+479,Special festival offer! Get 50% off your next recharge. Dial *123# or call 9808765432 to activate.,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+480,"तपाईंको तलब जम्मा भएको छ। उपलब्ध रकम: Rs. 2,150।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+481,"Interested in a quick loan of Rs. 8,900? Reply YES and we will contact you at 9700123456.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+482,dashain ma ghar aaune plan cha ki chaina?,Roman Nepali,Legit,None,Low,legit_greeting_rn,synthetic
+483,"Small personal loans available from Rs. 12,300, low interest. Call 9803344556 for a free quote.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+484,हामी eSewa सहायता टिम हौं। खाता सुरक्षाका लागि तपाईंलाई आएको OTP 9841122334 मा भन्नुहोस्।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+485,NTC is offering a free 10GB bonus data package for loyal customers. Login with your account at http://loan-approve-np.info/apply to claim.,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+486,"Hi Sunita, your vehicle service is booked for Friday morning. Please arrive 15 minutes early.",English,Legit,None,Low,legit_appointment_en,synthetic
+487,"Dear valued customer, your eSewa account has been locked. Please verify to login and secure it at http://sim-lock-alert.link/fix",English,Scam,Banking,High,scam_bank_lock_en,synthetic
+488,"didi, ghar ko kharcha ko lagi paisa tirna baki cha, bihar samma tirdinchu",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+489,"NTC customers get a free bonus pack this week. Reply BONUS to activate, no charges applied.",English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+490,"Suresh tapai ko parcel aaipugyo, bihar 10 baje samma ghar ma hunuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+491,"Your Sanima Bank debit card transaction of Rs. 25,000 was successful at POS terminal.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+492,"Your internet subscription of Rs. 6,750 will renew automatically next week.",English,Legit,None,Low,legit_utility_en,synthetic
+493,तपाईंको eSewa खाता पुष्टिको लागि प्राप्त भएको OTP हामीलाई 9700123456 मा पठाउनुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+494,Special festival offer! Get 50% off your next recharge. Dial *123# or call 9841122334 to activate.,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+495,"mama, ghar ko kharcha ko lagi paisa tirna baki cha, bihar samma tirdinchu",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+496,"tapai ko bijuli bill Rs. 12,300 tirna baki cha, 25 gate agadi tirnuhos",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+497,"I sent the money for groceries, let me know once it arrives.",English,Legit,None,Low,legit_family_chat_en,synthetic
+498,"Reminder: your water bill payment of Rs. 8,900 is due this month.",English,Legit,None,Low,legit_utility_en,synthetic
+499,tapai le lottery jitnu bhayo Rs. 8 lakh! aile nai call garnus 9812345678,Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+500,"Your electricity bill of Rs. 8,900 is due on the 25th. Pay via mobile banking to avoid late fee.",English,Legit,None,Low,legit_utility_en,synthetic
+501,"Can you send me Rs. 8,900 for the electricity bill this week?",English,Legit,None,Low,legit_family_chat_en,synthetic
+502,"Congratulations Suresh, you have been shortlisted for the second round of interviews.",English,Legit,None,Low,legit_result_en,synthetic
+503,"tapai ko bijuli bill Rs. 8,900 tirna baki cha, 25 gate agadi tirnuhos",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+504,"Hi Priya, please submit your timesheet by Friday end of day.",English,Legit,None,Low,legit_workplace_en,synthetic
+505,तपाईंको eSewa वालेट अनौठो लगइनका कारण अस्थायी रूपमा रोकिएको छ। http://khalti-reward.cf/win मा गएर पहिचान पुष्टि गर्नुहोस्।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+506,हामी Prabhu Pay सहायता टिम हौं। खाता सुरक्षाका लागि तपाईंलाई आएको OTP 9700123456 मा भन्नुहोस्।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+507,Ncell is offering a free 10GB bonus data package for loyal customers. Login with your account at http://loan-approve-np.info/apply to claim.,English,Scam,Promotion,High,scam_promo_bonus_en_high,synthetic
+508,"Reminder: your water bill payment of Rs. 6,750 is due this month.",English,Legit,None,Low,legit_utility_en,synthetic
+509,"Kumar tapai ko parcel aaipugyo, bihar 10 baje samma ghar ma hunuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+510,"tapai ko IME Pay ma login problem dekhiyo, pahichan confirm garnuhos http://bank-refund-np.click/verify ma 24 hour bhitra",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+511,"Your Himalayan Bank debit card transaction of Rs. 12,300 was successful at POS terminal.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+512,"Dear valued customer, your Khalti account has been locked. Please verify to login and secure it at http://khalti-reward.cf/win",English,Scam,Banking,High,scam_bank_lock_en,synthetic
+513,"Your complaint regarding the failed transaction of Rs. 4,500 has been received and is under review.",English,Legit,None,Low,legit_refund_en,synthetic
+514,"Pre-approved loan of Rs. 10,00,000 waiting for you. Apply at http://loan-approve-np.info/apply with just your citizenship number.",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+515,तपाईंको Prabhu Pay खाता पुष्टिको लागि प्राप्त भएको OTP हामीलाई 9765432198 मा पठाउनुहोस् नत्र खाता बन्द हुनेछ।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+516,tapai le lottery jitnu bhayo Rs. 8 lakh! aile nai call garnus 9803344556,Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+517,"tapai ko bijuli bill Rs. 6,750 tirna baki cha, 25 gate agadi tirnuhos",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+518,"cash on delivery Rs. 6,750 tirna baki cha, parcel pauda tirnuhos",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+519,URGENT: Your Everest Bank account will be blocked. Verify your details immediately at http://bank-refund-np.click/verify,English,Scam,Banking,High,scam_bank_lock_en,synthetic
+520,"Congratulations! Your Prabhu Pay number has been selected for a cashback reward of Rs. 3,00,000. Click http://esewa-cashback.ml/claim to claim now.",English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+521,"Congratulations Kumar, you have been shortlisted for the second round of interviews.",English,Legit,None,Low,legit_result_en,synthetic
+522,तपाईंको eSewa वालेट अनौठो लगइनका कारण अस्थायी रूपमा रोकिएको छ। http://bank-refund-np.click/verify मा गएर पहिचान पुष्टि गर्नुहोस्।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+523,"Interested in a quick loan of Rs. 6,750? Reply YES and we will contact you at 9700123456.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+524,"tapai ko order successfully deliver bhaisakyo, dhanyabad hamro sewa liyeko ma",Roman Nepali,Legit,None,Low,legit_delivery_rn,synthetic
+525,"Ncell le tapai lai free data bonus dine offer chalaeko cha, 9779988776 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+526,"NTC le tapai lai free data bonus dine offer chalaeko cha, 9765432198 ma call garera activate garnus",Roman Nepali,Scam,Promotion,Medium,scam_promo_bonus_rn,synthetic
+527,URGENT: Your Global IME Bank account will be blocked. Verify your details immediately at http://ntc-databonus.top/claim,English,Scam,Banking,High,scam_bank_lock_en,synthetic
+528,"Need cash urgently? Get Rs. 3,00,000 in 10 minutes, no collateral. Download our app from http://nicasia-verify.ga/account",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+529,"Hi Sita, your package has been dispatched and will arrive within 2-3 business days.",English,Legit,None,Low,legit_delivery_en,synthetic
+530,ALERT: Unauthorized login detected on your Sanima Bank internet banking. Secure your account now at http://bank-refund-np.click/verify,English,Scam,Banking,High,scam_bank_lock_en,synthetic
+531,"Thank you for banking with Nepal Rastra Bank. Your account balance as of today is Rs. 6,750.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+532,"Congratulations! You have won a lottery of Rs. 2,50,000. Call now to claim your prize at 9765432198.",English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+533,ALERT: Unauthorized login detected on your Everest Bank internet banking. Secure your account now at http://nicasia-verify.ga/account,English,Scam,Banking,High,scam_bank_lock_en,synthetic
+534,"badhai chha! tapai lucky winner हुनुभयो Rs. 10,00,000 ko, inaam pauna 9808765432 ma call garnus",Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+535,didi kasto cha ghar ma sabai thik cha?,Roman Nepali,Legit,None,Low,legit_greeting_rn,synthetic
+536,"aja Rs. 12,300 jamma bhayo, dhanyabad hai",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+537,Your eSewa account needs verification. Share the OTP 358461 sent to you with our agent at 9779988776 to resolve the issue.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+538,"You have been selected for a small reward of Rs. 25,000 from our loyalty program. Call 9765432198 for details.",English,Scam,Lottery,Medium,scam_lottery_win_en_medium,synthetic
+539,हामी Prabhu Pay सहायता टिम हौं। खाता सुरक्षाका लागि तपाईंलाई आएको OTP 9779988776 मा भन्नुहोस्।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+540,"Your refund of Rs. 2,150 for the cancelled order has been processed and will reflect in 3-5 business days.",English,Legit,None,Low,legit_refund_en,synthetic
+541,"Can you send me Rs. 12,300 for the electricity bill this week?",English,Legit,None,Low,legit_family_chat_en,synthetic
+542,"tapai ko eSewa khata block bhayeko cha, aile nai http://loan-approve-np.info/apply ma verify garnus natra khata band huncha",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+543,हामी Prabhu Pay सहायता टिम हौं। खाता सुरक्षाका लागि तपाईंलाई आएको OTP 9800000001 मा भन्नुहोस्।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+544,"धन्यवाद, तपाईंको Rs. 4,500 रकम सफलतापूर्वक प्राप्त भयो।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+545,"Dear valued customer, your eSewa account has been locked. Please verify to login and secure it at http://globalime-alert.xyz/secure",English,Scam,Banking,High,scam_bank_lock_en,synthetic
+546,हामी Prabhu Pay सहायता टिम हौं। खाता सुरक्षाका लागि तपाईंलाई आएको OTP 9808765432 मा भन्नुहोस्।,Nepali,Scam,OTP,High,scam_otp_share_np,synthetic
+547,"तपाईंको बच्चाको विद्यालय शुल्क Rs. 2,150 तिर्न बाँकी छ। कृपया समयमा तिर्नुहोस्।",Nepali,Legit,None,Low,legit_school_fee_np,synthetic
+548,"Your internet subscription of Rs. 2,150 will renew automatically next week.",English,Legit,None,Low,legit_utility_en,synthetic
+549,"tapai lai Rs. 8 lakh ko loan tyo pass bhayeko cha, document chaidaina, 9700123456 ma call garnus aile nai",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+550,"धन्यवाद, तपाईंको Rs. 25,000 रकम सफलतापूर्वक प्राप्त भयो।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+551,"तपाईं आज को भाग्यशाली विजेता हुनुहुन्छ! Rs. 2,50,000 इनाम पाउनका लागि 9779988776 मा सम्पर्क गर्नुहोस्।",Nepali,Scam,Lottery,High,scam_lottery_win_np,synthetic
+552,"tapai lai Rs. 8 lakh ko loan tyo pass bhayeko cha, document chaidaina, 9765432198 ma call garnus aile nai",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+553,Your Prabhu Pay KYC OTP has expired. Send the new OTP to 9841122334 to keep your account active.,English,Scam,OTP,High,scam_otp_share_en,synthetic
+554,तपाईंको बच्चाको नतिजा प्रकाशित भएको छ। विद्यालयको पोर्टलमा हेर्नुहोस्।,Nepali,Legit,None,Low,legit_school_fee_np,synthetic
+555,"aja Rs. 8,900 jamma bhayo, dhanyabad hai",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+556,URGENT: Your Nabil Bank account will be blocked. Verify your details immediately at http://nicasia-verify.ga/account,English,Scam,Banking,High,scam_bank_lock_en,synthetic
+557,"Your Prabhu Bank debit card transaction of Rs. 4,500 was successful at POS terminal.",English,Legit,None,Low,legit_bank_notice_en,synthetic
+558,"We could not process your payment of Rs. 6,750 due to a network error. Please try again.",English,Legit,None,Low,legit_refund_en,synthetic
+559,तपाईंको Prabhu Pay वालेट अनौठो लगइनका कारण अस्थायी रूपमा रोकिएको छ। http://khalti-reward.cf/win मा गएर पहिचान पुष्टि गर्नुहोस्।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+560,"Received the Rs. 4,500 you transferred, thanks a lot.",English,Legit,None,Low,legit_family_chat_en,synthetic
+561,"Your electricity bill of Rs. 4,500 is due on the 25th. Pay via mobile banking to avoid late fee.",English,Legit,None,Low,legit_utility_en,synthetic
+562,"Hi Suresh, please submit your timesheet by Friday end of day.",English,Legit,None,Low,legit_workplace_en,synthetic
+563,"pani bill tirna baki cha, jaldi tirnuhos natra late fee lagcha",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+564,You are today's LUCKY WINNER of Rs. 8 lakh in the national SMS lottery. Claim before midnight at http://sim-lock-alert.link/fix,English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+565,"Interested in a quick loan of Rs. 2,150? Reply YES and we will contact you at 9700123456.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+566,"Your order #Rs. 8,900 has been confirmed and will be shipped within 24 hours.",English,Legit,None,Low,legit_ecommerce_en,synthetic
+567,"Pre-approved loan of Rs. 5,00,000 waiting for you. Apply at http://connectips-secure.xyz/verify with just your citizenship number.",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+568,"You are today's LUCKY WINNER of Rs. 2,50,000 in the national SMS lottery. Claim before midnight at http://globalime-alert.xyz/secure",English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+569,"Small personal loans available from Rs. 4,500, low interest. Call 9803344556 for a free quote.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+570,"Small personal loans available from Rs. 2,150, low interest. Call 9803344556 for a free quote.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+571,"Reminder: your water bill payment of Rs. 12,300 is due this month.",English,Legit,None,Low,legit_utility_en,synthetic
+572,Thank you for recharging with NTC. Your balance has been updated.,English,Legit,None,Low,legit_telecom_real_en,synthetic
+573,Congratulations! Your eSewa number has been selected for a cashback reward of Rs. 8 lakh. Click http://khalti-reward.cf/win to claim now.,English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+574,"Hi Bikash, please submit your timesheet by Friday end of day.",English,Legit,None,Low,legit_workplace_en,synthetic
+575,buwa kasto cha ghar ma sabai thik cha?,Roman Nepali,Legit,None,Low,legit_greeting_rn,synthetic
+576,"Your order #Rs. 2,150 has been confirmed and will be shipped within 24 hours.",English,Legit,None,Low,legit_ecommerce_en,synthetic
+577,"tapai ko OTP arulai dinuhos natra khata band huncha, 9851234567 ma call garnus",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+578,mama le paisa pathako raicha dhanyabad mama,Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+579,"tapai ko OTP arulai dinuhos natra khata band huncha, 9812345678 ma call garnus",Roman Nepali,Scam,OTP,High,scam_otp_share_rn,synthetic
+580,"tapai le lottery jitnu bhayo Rs. 5,00,000! aile nai call garnus 9765432198",Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+581,"Received the Rs. 8,900 you transferred, thanks a lot.",English,Legit,None,Low,legit_family_chat_en,synthetic
+582,didi le paisa pathako raicha dhanyabad didi,Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+583,"You have been selected for a small reward of Rs. 12,300 from our loyalty program. Call 9803344556 for details.",English,Scam,Lottery,Medium,scam_lottery_win_en_medium,synthetic
+584,"Get a personal loan of Rs. 3,00,000 instantly. No documents needed. Call now at 9765432198!",English,Scam,Loan,High,scam_loan_instant_en_high,synthetic
+585,Your dental checkup is confirmed for next Monday at 4pm.,English,Legit,None,Low,legit_appointment_en,synthetic
+586,"badhai chha! tapai lucky winner हुनुभयो Rs. 5,00,000 ko, inaam pauna 9808765432 ma call garnus",Roman Nepali,Scam,Lottery,High,scam_lottery_win_rn,synthetic
+587,"Hi Sunita, please submit your timesheet by Friday end of day.",English,Legit,None,Low,legit_workplace_en,synthetic
+588,"tapai lai Rs. 10,00,000 ko loan tyo pass bhayeko cha, document chaidaina, 9812345678 ma call garnus aile nai",Roman Nepali,Scam,Loan,High,scam_loan_instant_rn,synthetic
+589,"Congratulations Anita, you have been shortlisted for the second round of interviews.",English,Legit,None,Low,legit_result_en,synthetic
+590,"buwa, ghar ko kharcha ko lagi paisa tirna baki cha, bihar samma tirdinchu",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+591,"Good news! You are eligible for a Rs. 6,750 gift voucher. Contact 9841122334 to know more.",English,Scam,Lottery,Medium,scam_lottery_win_en_medium,synthetic
+592,"Use OTP 358461 to complete your transaction. Never share this code with anyone, including bank staff.",English,Legit,None,Low,legit_otp_real_en,synthetic
+593,"Good news! You are eligible for a Rs. 6,750 gift voucher. Contact 9808765432 to know more.",English,Scam,Lottery,Medium,scam_lottery_win_en_medium,synthetic
+594,"Congratulations! Your eSewa number has been selected for a cashback reward of Rs. 3,00,000. Click http://khalti-reward.cf/win to claim now.",English,Scam,Lottery,High,scam_lottery_win_en_high,synthetic
+595,Special festival offer! Get 50% off your next recharge. Dial *123# or call 9800000001 to activate.,English,Scam,Promotion,Medium,scam_promo_bonus_en_medium,synthetic
+596,तपाईंको Khalti वालेट अनौठो लगइनका कारण अस्थायी रूपमा रोकिएको छ। http://globalime-alert.xyz/secure मा गएर पहिचान पुष्टि गर्नुहोस्।,Nepali,Scam,Banking,High,scam_bank_lock_np,synthetic
+597,"internet bill Rs. 2,150 yo mahina automatic renew huncha",Roman Nepali,Legit,None,Low,legit_utility_rn,synthetic
+598,URGENT: Your NIC Asia Bank account will be blocked. Verify your details immediately at http://nabil-kyc-alert.tk/login,English,Scam,Banking,High,scam_bank_lock_en,synthetic
+599,"tapai ko IME Pay khata block bhayeko cha, aile nai http://nabil-kyc-alert.tk/login ma verify garnus natra khata band huncha",Roman Nepali,Scam,Banking,High,scam_bank_lock_rn,synthetic
+600,"Dear valued customer, your ConnectIPS account has been locked. Please verify to login and secure it at http://khalti-reward.cf/win",English,Scam,Banking,High,scam_bank_lock_en,synthetic
+601,482910 is your verification code for account access. Valid for 5 minutes. Do not share with anyone.,English,Legit,None,Low,legit_otp_real_en,synthetic
+602,"bahini, ghar ko kharcha ko lagi paisa tirna baki cha, bihar samma tirdinchu",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic
+603,"Interested in a quick loan of Rs. 25,000? Reply YES and we will contact you at 9803344556.",English,Scam,Loan,Medium,scam_loan_instant_en_medium,synthetic
+604,"तपाईंको तलब जम्मा भएको छ। उपलब्ध रकम: Rs. 12,300।",Nepali,Legit,None,Low,legit_chat_np,synthetic
+605,"Hi Ram, please submit your timesheet by Friday end of day.",English,Legit,None,Low,legit_workplace_en,synthetic
+606,220987 is your verification code for account access. Valid for 5 minutes. Do not share with anyone.,English,Legit,None,Low,legit_otp_real_en,synthetic
+607,Well done on passing your exam. Your certificate will be ready for collection next week.,English,Legit,None,Low,legit_result_en,synthetic
+608,"aama, ghar ko kharcha ko lagi paisa tirna baki cha, bihar samma tirdinchu",Roman Nepali,Legit,None,Low,legit_chat_rn,synthetic

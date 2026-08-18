@@ -1,0 +1,29 @@
+timestamp,language,label,scam_type,risk_level,confidence,threat_score,message
+2026-08-04T12:21:16,English,Scam,Banking,High,0.9965,71,URGENT: Your bank account will be blocked. Verify your details immediately at http://fake-bank-nepal.com/verify
+2026-08-04T12:21:16,English,Legit,None,Low,0.9656,2,"Your salary has been credited. Available balance: Rs. 45,230."
+2026-08-04T12:21:17,English,Legit,None,Low,0.9681,2,some text
+2026-08-04T12:21:18,English,Scam,Banking,High,0.9997,72,URGENT: verify your account now at http://bit.ly/x
+2026-08-04T12:21:18,English,Legit,None,Low,0.9049,15,Your OTP for login is 482910. Do not share this with anyone.
+2026-08-04T12:21:18,Roman Nepali,Scam,Lottery,High,0.9994,67,tapai le lottery jitnu bhayo Rs. 10 lakh! aile nai call garnus 9800000001
+2026-08-04T12:21:19,Roman Nepali,Scam,Loan,High,0.4691,32,Get a personal loan of Rs. 5 lakh instantly. No documents needed. Call now!
+2026-08-04T12:21:20,Roman Nepali,Scam,Loan,High,0.4691,32,Get a personal loan of Rs. 5 lakh instantly. No documents needed. Call now!
+2026-08-04T12:21:30,English,Scam,Banking,High,0.9965,71,URGENT: Your bank account will be blocked. Verify your details immediately at http://fake-bank-nepal.com/verify
+2026-08-04T12:21:30,Nepali,Scam,Banking,High,0.9504,65,तपाईंको बैंक खाता बन्द हुनेछ। कृपया तुरुन्त आफ्नो विवरण यहाँ पुष्टि गर्नुहोस्: http://fake-bank.com/verify
+2026-08-04T12:21:31,English,Scam,Banking,High,1.0000,72,URGENT verify your account now at http://bit.ly/xyz call 9800000001 ref: ABC1234
+2026-08-04T12:21:31,Roman Nepali,Scam,Loan,High,0.4691,32,Get a personal loan of Rs. 5 lakh instantly. No documents needed. Call now!
+2026-08-04T12:21:41,English,Scam,Banking,High,0.9965,71,URGENT: Your bank account will be blocked. Verify your details immediately at http://fake-bank-nepal.com/verify
+2026-08-04T12:21:42,English,Legit,None,Low,0.9656,2,"Your salary has been credited. Available balance: Rs. 45,230."
+2026-08-04T12:39:38,English,Legit,None,Low,0.9681,2,hwlpp
+2026-08-16T12:11:15,English,Legit,None,Low,0.9681,2,heloo
+2026-08-16T12:11:18,English,Scam,Banking,High,0.9965,71,URGENT: Your bank account will be blocked. Verify your details immediately at http://fake-bank-nepal.com/verify
+2026-08-16T12:14:17,English,Scam,Banking,High,0.9965,71,URGENT: Your bank account will be blocked. Verify your details immediately at http://fake-bank-nepal.com/verify
+2026-08-16T12:15:11,English,Scam,Banking,High,0.9965,71,URGENT: Your bank account will be blocked. Verify your details immediately at http://fake-bank-nepal.com/verify
+2026-08-16T12:15:16,English,Legit,None,Low,0.9656,2,"Your salary has been credited. Available balance: Rs. 45,230."
+2026-08-16T12:15:23,English,Scam,Banking,High,0.9965,71,URGENT: Your bank account will be blocked. Verify your details immediately at http://fake-bank-nepal.com/verify
+2026-08-16T12:31:53,English,Scam,Banking,High,0.9965,71,URGENT: Your bank account will be blocked. Verify your details immediately at http://fake-bank-nepal.com/verify
+2026-08-16T12:32:09,English,Legit,None,Low,0.9681,2,hello
+2026-08-16T12:32:42,English,Legit,None,Low,0.9656,2,"Your salary has been credited. Available balance: Rs. 45,230."
+2026-08-16T12:32:58,Roman Nepali,Scam,Lottery,High,0.9994,67,tapai le lottery jitnu bhayo Rs. 10 lakh! aile nai call garnus 9800000001
+2026-08-16T12:40:53,Roman Nepali,Scam,Lottery,High,0.9994,67,tapai le lottery jitnu bhayo Rs. 10 lakh! aile nai call garnus 9800000001
+2026-08-16T12:57:32,English,Scam,Banking,High,0.9965,71,URGENT: Your bank account will be blocked. Verify your details immediately at http://fake-bank-nepal.com/verify
+2026-08-16T12:57:33,English,Scam,Banking,High,0.9965,71,URGENT: Your bank account will be blocked. Verify your details immediately at http://fake-bank-nepal.com/verify

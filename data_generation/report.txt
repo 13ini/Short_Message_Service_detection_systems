@@ -1,0 +1,34 @@
+TOTAL ROWS: 608  (real=136, synthetic=472)
+
+label:
+label
+Legit    315
+Scam     293
+
+language:
+language
+English         320
+Roman Nepali    192
+Nepali           96
+
+scam_type (Scam rows only):
+scam_type
+Banking      62
+Lottery      60
+Promotion    58
+OTP          57
+Loan         56
+
+risk_level:
+risk_level
+Low       315
+High      231
+Medium     62
+
+risk_level within Scam rows:
+risk_level
+High      231
+Medium     62
+
+
+Unique template_id groups: 170
